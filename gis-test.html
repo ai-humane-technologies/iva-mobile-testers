@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>gis test</title>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<div id="b"></div><pre id="o">waiting</pre>
+<script>
+window.onload=function(){
+  google.accounts.id.initialize({client_id:"5770064281-neenptied8v87u81e5pi3adud23o6oeu.apps.googleusercontent.com",callback:function(r){window.__cred=r.credential;document.getElementById('o').textContent='got token len '+r.credential.length;}});
+  google.accounts.id.renderButton(document.getElementById('b'),{theme:'filled_blue',size:'large'});
+};
+</script>
